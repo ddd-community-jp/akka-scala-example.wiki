@@ -287,3 +287,7 @@ sender() がイベント送信元へ送るやつ → RestAPI
 * Scalaでは記号のメソッド名を定義できる
     * 悪名高き `/:`, `:\` とか
 
+## 非同期
+
+- https://mashi.hatenablog.com/entry/2014/11/24/010417
+- https://mashi.hatenablog.com/entry/2014/12/08/000149
