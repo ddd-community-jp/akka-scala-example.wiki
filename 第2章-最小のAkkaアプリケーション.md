@@ -33,6 +33,8 @@ sbt clean compile test
 
 #### 気づき
 
+>ここの図は[Manning](https://www.manning.com/books/akka-in-action)が無料で公開しているドキュメントの図のリンクを張っています。
+
 ![図2.1](https://drek4537l1klr.cloudfront.net/roestenburg/Figures/02fig01.jpg)
 
 - ActorSystem→RestApi→BoxOffice→TicketSellerの4階層でアクターが作れられている感じ?
